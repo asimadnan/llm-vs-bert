@@ -1,0 +1,25 @@
+{
+  "run_tag": "strict_test_20250830_155240",
+  "model": "gpt-4o-mini",
+  "temperature": 0.0,
+  "seed": 456,
+  "test_rows": 2388,
+  "labels": [
+    "Bullish",
+    "Bearish",
+    "Neutral"
+  ],
+  "usage": {
+    "prompt_tokens": 416646,
+    "completion_tokens": 3302,
+    "total_tokens": 419948,
+    "cost_usd": 0.2579124,
+    "price_input_per_1k": 0.0006,
+    "price_output_per_1k": 0.0024
+  },
+  "metrics": {
+    "accuracy": 0.842964824120603,
+    "ece": 0.14051555892936407
+  },
+  "timestamp": "2025-08-30 15:52:40"
+}

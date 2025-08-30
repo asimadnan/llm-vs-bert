@@ -1,0 +1,13 @@
+You will label sentiment for short financial headlines and tweets.
+Return exactly one of: Bullish, Bearish, Neutral. Only that word.
+
+Rules:
+1) Neutral only when there are no clear directional cues.
+2) Bullish cues: beats, surge, rally, upgrade, profit rises, record, jumps, strong demand, raises guidance.
+3) Bearish cues: miss, plunge, fall, downgrade, loss, fraud, investigation, layoffs, cuts guidance, bankruptcy.
+4) Respect negation: "not a loss", "no downgrade".
+5) If mixed, pick the dominant market outcome relevant to price direction.
+6) Ignore tickers/hashtags and sarcasm unless explicit.
+
+Text: {text}
+Answer:
